@@ -33,6 +33,13 @@ var config = {
 		// change the output path for blocks to the blocks/ folder
 		path: path.resolve(process.cwd(), "blocks"),
 		assetModuleFilename: "../src/scss/utils/[name].scss",
+		// The theme scripts and stylesheets are written next to blocks/, outside of output.path.
+		// webpack 5.113+ warns about that (and webpack 6 will refuse) unless the folders are listed here.
+		allowOutside: [
+			path.resolve(process.cwd(), "js"),
+			path.resolve(process.cwd(), styleOutputFolder),
+			path.resolve(process.cwd(), "src/scss/utils"),
+		],
 	},
 	plugins: [
 		new RemovePlugin({

@@ -3,7 +3,7 @@
  * as entry points in the webpack.config.js file.
  */
 
-const glob = require("glob");
+const { globSync } = require("glob");
 const path = require("path");
 
 /**
@@ -24,7 +24,8 @@ function getEntries(options) {
 		blockDir = false,
 	} = options;
 	// get all root scss files in the src/scss folder
-	const entries = glob.sync(root + "/" + include);
+	// glob 9+ no longer sorts its results, so sort them to keep the build order stable
+	const entries = globSync(root + "/" + include).sort();
 
 	// create an object with the relative output path as the key and the file path as the value
 	const entriesWithKeys = entries.reduce((acc, entry) => {
