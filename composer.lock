@@ -982,15 +982,15 @@
         },
         {
             "name": "wpackagist-plugin/google-site-kit",
-            "version": "1.193.0",
+            "version": "1.194.0",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/google-site-kit/",
-                "reference": "tags/1.193.0"
+                "reference": "tags/1.194.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/google-site-kit.1.193.0.zip"
+                "url": "https://downloads.wordpress.org/plugin/google-site-kit.1.194.0.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
@@ -1036,15 +1036,15 @@
         },
         {
             "name": "wpackagist-plugin/mailgun",
-            "version": "2.2.3",
+            "version": "2.2.4",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/mailgun/",
-                "reference": "tags/2.2.3"
+                "reference": "tags/2.2.4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/mailgun.2.2.3.zip"
+                "url": "https://downloads.wordpress.org/plugin/mailgun.2.2.4.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
