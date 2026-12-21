@@ -64,9 +64,9 @@ jobs:
         working-directory: ./public/content/themes/anthonyskelton
         run: composer install
 
-      - name: Install Yarn Dependencies
+      - name: Install Node Dependencies
         working-directory: ./public/content/themes/anthonyskelton
-        run: npm install
+        run: npm ci
 
       - name: Build Theme
         working-directory: ./public/content/themes/anthonyskelton
