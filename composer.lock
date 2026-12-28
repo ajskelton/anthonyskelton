@@ -1018,15 +1018,15 @@
         },
         {
             "name": "wpackagist-plugin/limit-login-attempts-reloaded",
-            "version": "3.4.13",
+            "version": "3.4.14",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/limit-login-attempts-reloaded/",
-                "reference": "tags/3.4.13"
+                "reference": "tags/3.4.14"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/limit-login-attempts-reloaded.3.4.13.zip"
+                "url": "https://downloads.wordpress.org/plugin/limit-login-attempts-reloaded.3.4.14.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
